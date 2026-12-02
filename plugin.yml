@@ -1,0 +1,20 @@
+name: KasaPlugin
+version: 1.0.0
+main: pl.kasa.KasaPlugin
+api-version: "1.20"
+description: Pokazuje zarobek z podniesionych przedmiotow.
+
+commands:
+  saldo:
+    description: Pokazuje Twoje saldo
+    usage: /saldo
+    aliases: [balance, kasa]
+  kasareload:
+    description: Przeladowuje config pluginu
+    usage: /kasareload
+    permission: kasa.admin
+
+permissions:
+  kasa.admin:
+    description: Dostep do komend administratora
+    default: op

@@ -1,0 +1,20 @@
+# Cena za 1 sztuke przedmiotu (nazwy materialow wg Bukkit, WIELKIMI LITERAMI)
+prices:
+  REDSTONE: 0.89
+  DIAMOND: 8.17
+  LAPIS_LAZULI: 0.97
+  RAW_IRON: 1.0
+  IRON_INGOT: 1.0
+
+# Symbol waluty
+currency-symbol: "$"
+
+# Przesuniecie napisu od srodka ekranu (w spacjach).
+# Dodatnie = w prawo, ujemne = w lewo, 0 = idealnie na srodku.
+offset-spaces: 12
+
+# Ile sekund napis jest widoczny (kolejne przedmioty w tym czasie sie sumuja)
+show-seconds: 3
+
+# Co ile sekund zapisywac dane na dysk
+autosave-seconds: 300
